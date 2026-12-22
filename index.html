@@ -2154,40 +2154,40 @@ const DEEZER_TRACK = 'https://api.deezer.com/track/';
 const TRANSLATE_API = 'https://api.mymemory.translated.net/get';
 const LANGUAGES = { es: 'Español', en: 'English', pt: 'Português', fr: 'Français', de: 'Deutsch', it: 'Italiano', ja: '日本語', ko: '한국어', zh: '中文', ru: 'Русский', ar: 'العربية' };
 
+
+/* === MARCOS v15: sistema completo con animaciones y tienda === */
 const FRAMES_CONFIG = [
     { code: 'none', name: 'Sin marco', img: null, unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
-    { code: 'frame_blue', name: 'Azul', img: 'https://TU_CDN/frame_blue.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
-    { code: 'frame_green', name: 'Verde', img: 'https://TU_CDN/frame_green.png', unlockDays: 3, exclusive: false, animation: null, price: 0, showInShop: false },
-    { code: 'frame_silver', name: 'Plata', img: 'https://TU_CDN/frame_silver.png', unlockDays: 7, exclusive: false, animation: 'flip', price: 0, showInShop: false },
-    { code: 'frame_gold', name: 'Oro', img: 'https://TU_CDN/frame_gold.png', unlockDays: 30, exclusive: false, animation: 'jelly', price: 0, showInShop: false },
-    { code: 'frame_diamond', name: 'Diamante', img: 'https://TU_CDN/frame_diamond.png', unlockDays: 100, exclusive: false, animation: 'pulse', price: 0, showInShop: false },
-    { code: 'frame_exclusive', name: 'Exclusivo', img: 'https://TU_CDN/frame_exclusive.png', unlockDays: null, exclusive: true, animation: 'spin', price: 500, showInShop: true },
-    { code: 'frame_fire', name: 'Fuego', img: 'https://TU_CDN/frame_fire.png', unlockDays: null, exclusive: true, animation: 'pulse', price: 300, showInShop: true },
-    { code: 'frame_rainbow', name: 'Arcoíris', img: 'https://TU_CDN/frame_rainbow.png', unlockDays: null, exclusive: true, animation: 'rainbow', price: 800, showInShop: true },
-    { code: 'frame_aurora', name: 'Aurora', img: 'https://TU_CDN/frame_aurora.png', unlockDays: null, exclusive: true, animation: 'float', price: 1000, showInShop: true },
-    { code: 'frame_bounce', name: 'Rebote', img: 'https://TU_CDN/frame_bounce.png', unlockDays: null, exclusive: true, animation: 'bounce', price: 400, showInShop: true },
-    { code: 'frame_swing', name: 'Balanceo', img: 'https://TU_CDN/frame_swing.png', unlockDays: null, exclusive: true, animation: 'swing', price: 600, showInShop: true },
-    { code: 'frame_twist', name: 'Giro', img: 'https://TU_CDN/frame_twist.png', unlockDays: null, exclusive: true, animation: 'twist', price: 700, showInShop: true },
-    { code: 'frame_heartbeat', name: 'Latido', img: 'https://TU_CDN/frame_heartbeat.png', unlockDays: null, exclusive: true, animation: 'heartbeat', price: 900, showInShop: true },
-    { code: 'frame_shake', name: 'Temblor', img: 'https://TU_CDN/frame_shake.png', unlockDays: null, exclusive: true, animation: 'shake', price: 550, showInShop: true },
-    { code: 'frame_jelly', name: 'Gelatina', img: 'https://TU_CDN/frame_jelly.png', unlockDays: null, exclusive: true, animation: 'jelly', price: 450, showInShop: true },
-    { code: 'frame_rubber', name: 'Elástico', img: 'https://TU_CDN/frame_rubber.png', unlockDays: null, exclusive: true, animation: 'rubber', price: 500, showInShop: true },
-    { code: 'frame_tada', name: 'Sorpresa', img: 'https://TU_CDN/frame_tada.png', unlockDays: null, exclusive: true, animation: 'tada', price: 750, showInShop: true },
-    { code: 'frame_zoom', name: 'Zoom', img: 'https://TU_CDN/frame_zoom.png', unlockDays: null, exclusive: true, animation: 'zoom', price: 650, showInShop: true },
-    { code: 'frame_roll', name: 'Rodillo', img: 'https://TU_CDN/frame_roll.png', unlockDays: null, exclusive: true, animation: 'roll', price: 850, showInShop: true },
-    { code: 'frame_tilt', name: 'Cabeceo', img: 'https://TU_CDN/frame_tilt.png', unlockDays: null, exclusive: true, animation: 'tilt', price: 550, showInShop: true },
-    { code: 'frame_blink', name: 'Parpadeo', img: 'https://TU_CDN/frame_blink.png', unlockDays: null, exclusive: true, animation: 'blink', price: 350, showInShop: true },
-    { code: 'frame_nod', name: 'Asentir', img: 'https://TU_CDN/frame_nod.png', unlockDays: null, exclusive: true, animation: 'nod', price: 400, showInShop: true },
-    { code: 'frame_wiggle', name: 'Meneo', img: 'https://TU_CDN/frame_wiggle.png', unlockDays: null, exclusive: true, animation: 'wiggle', price: 600, showInShop: true },
-    { code: 'frame_drift', name: 'Deriva', img: 'https://TU_CDN/frame_drift.png', unlockDays: null, exclusive: true, animation: 'drift', price: 700, showInShop: true },
-    { code: 'frame_orbit', name: 'Órbita', img: 'https://TU_CDN/frame_orbit.png', unlockDays: null, exclusive: true, animation: 'orbit', price: 800, showInShop: true },
-    { code: 'frame_glitch', name: 'Glitch', img: 'https://TU_CDN/frame_glitch.png', unlockDays: null, exclusive: true, animation: 'glitch', price: 950, showInShop: true },
-    { code: 'frame_flip', name: 'Voltear', img: 'https://TU_CDN/frame_flip.png', unlockDays: null, exclusive: true, animation: 'flip', price: 600, showInShop: true },
-    { code: 'frame_flipx', name: 'Voltear X', img: 'https://TU_CDN/frame_flipx.png', unlockDays: null, exclusive: true, animation: 'flipx', price: 600, showInShop: true },
-    { code: 'frame_squeeze', name: 'Apretar', img: 'https://TU_CDN/frame_squeeze.png', unlockDays: null, exclusive: true, animation: 'squeeze', price: 500, showInShop: true },
-    { code: 'frame_stretch', name: 'Estirar', img: 'https://TU_CDN/frame_stretch.png', unlockDays: null, exclusive: true, animation: 'stretch', price: 500, showInShop: true },
-    { code: 'frame_slidein', name: 'Deslizar', img: 'https://TU_CDN/frame_slidein.png', unlockDays: null, exclusive: true, animation: 'slidein', price: 550, showInShop: true }
+
+    { code: '001', name: 'Azul', img: 'https://i.ibb.co/BV1wv8CJ/IMG-2804.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: 'AAB', name: 'Azul', img: 'https://i.ibb.co/sdHGrcxq/IMG-2808.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: 'AAA', name: 'Azul', img: 'https://i.postimg.cc/tRNbzwLD/IMG-2837.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: 'AAC', name: 'Azul', img: 'https://i.postimg.cc/KY8J39dn/IMG-2841.png', unlockDays: 10, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: 'AAD', name: 'Azul', img: 'https://i.postimg.cc/Ghs0Hpk8/IMG-2845.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '002', name: 'Azul', img: 'https://i.ibb.co/C3dqf63c/IMG-2774.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '003', name: 'Verde', img: 'https://i.ibb.co/zHZ1vRQT/IMG-2773.png', unlockDays: 10, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '004', name: 'Verde', img: 'https://i.ibb.co/HTkVgmPs/IMG-2775.png', unlockDays: 60, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '005', name: 'Diamante', img: 'https://i.ibb.co/yccX9YQb/IMG-2772.png', unlockDays: 10, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '007', name: 'Niebla', img: 'https://i.ibb.co/QvNN8yJq/IMG-2938.png', unlockDays: 30, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '008', name: 'Filo', img: 'https://i.postimg.cc/WbPdx2qC/IMG-2951.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '009', name: 'Milo 111', img: 'https://i.ibb.co/VcpqVb5y/IMG-2799.png', unlockDays: 0, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: '010', name: 'Amor el aire', img: 'https://i.ibb.co/MyDpb5ZT/IMG-2939.png', unlockDays: 30, exclusive: false, animation: null, price: 0, showInShop: false },
+
+    { code: 'frame_exclusive', name: 'Exclusivo', img: 'https://i.postimg.cc/wBGHth8G/Marco-exclusivo.png', unlockDays: null, exclusive: true, animation: null, price: 0, showInShop: false }
 ];
+
 
 const STREAK_ICONS_CONFIG = [
     { minDays: 0, icon: 'https://i.postimg.cc/Hn6Z5VbW/IMG-2973.png' },
